@@ -1,0 +1,4 @@
+interface:
+  display_name: "General Learning"
+  short_description: "Learn a skill and check what you can do unaided"
+  default_prompt: "Use $general-learning to help me practice reversing a percentage change and check what I remember later."

@@ -1,0 +1,15 @@
+name: Check tutoring skills
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/build.py --check
+      - run: python3 -m unittest discover -s tools -p 'test_*.py'

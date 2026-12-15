@@ -1,0 +1,4 @@
+interface:
+  display_name: "Psychology and Cognitive Science"
+  short_description: "Evaluate evidence, critique papers and design tests"
+  default_prompt: "Use $psyc-learning to help me test a theory against a rival explanation in an empirical paper."
